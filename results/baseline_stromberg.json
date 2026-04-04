@@ -1,0 +1,611 @@
+{
+  "summary": {
+    "success_rate": 1.0,
+    "mean_fraction_in_goal": 1.0,
+    "mean_steps": 14.57,
+    "mean_reward": 1.05,
+    "n_episodes": 100
+  },
+  "episodes": [
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 10,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.05
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 11,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 18,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 16,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 22,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 17,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 16,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 11,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 19,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 26,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 21,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 23,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 18,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 24,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 19,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 19,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 10,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 11,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 10,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 17,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 16,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 22,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 19,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 20,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 11,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 11,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 11,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 11,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 25,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 21,
+      "total_reward": 1.05
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.05
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 11,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 24,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 14,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 16,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 19,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 20,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 12,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 15,
+      "total_reward": 1.0499999999999998
+    },
+    {
+      "success": true,
+      "fraction_in_goal": 1.0,
+      "steps": 13,
+      "total_reward": 1.0499999999999998
+    }
+  ]
+}

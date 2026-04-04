@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+results/hierarchical_dreamer/
+results/multidog_dreamer/
+results/tmp_frames*/
+results/*.mp4
+results/10dogs/tmp_*/
+nohup.out
+*.log
+monitor_and_run.sh

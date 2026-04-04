@@ -1,0 +1,30 @@
+{
+  "single_cem": {
+    "success_rate": 1.0,
+    "mean_macro_steps": 43.4,
+    "mean_macro_steps_succ": 43.4,
+    "n_episodes": 100,
+    "n_success": 100
+  },
+  "two_reactive": {
+    "success_rate": 0.98,
+    "mean_macro_steps": 93.7,
+    "mean_macro_steps_succ": 90.16326530612245,
+    "n_episodes": 100,
+    "n_success": 98
+  },
+  "two_cem": {
+    "success_rate": 1.0,
+    "mean_macro_steps": 58.33,
+    "mean_macro_steps_succ": 58.33,
+    "n_episodes": 100,
+    "n_success": 100
+  },
+  "centralized_cem": {
+    "success_rate": 0.99,
+    "mean_macro_steps": 62.82,
+    "mean_macro_steps_succ": 60.75757575757576,
+    "n_episodes": 100,
+    "n_success": 99
+  }
+}

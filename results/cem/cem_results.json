@@ -1,0 +1,42 @@
+{
+  "reactive": {
+    "success_rate": 1.0,
+    "mean_macro_steps": 41.415,
+    "std_macro_steps": 17.193684160179284,
+    "mean_reward": 1.05,
+    "mean_decision_ms": 4.17735524081677,
+    "n_episodes": 200
+  },
+  "cem_H5_N256": {
+    "success_rate": 1.0,
+    "mean_macro_steps": 43.295,
+    "std_macro_steps": 17.695139869466985,
+    "mean_reward": 1.05,
+    "mean_decision_ms": 14.600809968904137,
+    "n_episodes": 200
+  },
+  "cem_H8_N512": {
+    "success_rate": 1.0,
+    "mean_macro_steps": 44.665,
+    "std_macro_steps": 18.75640623893607,
+    "mean_reward": 1.05,
+    "mean_decision_ms": 30.174863956135,
+    "n_episodes": 200
+  },
+  "cem_H12_N512": {
+    "success_rate": 0.995,
+    "mean_macro_steps": 44.24,
+    "std_macro_steps": 20.60806638188066,
+    "mean_reward": 1.044925,
+    "mean_decision_ms": 41.191797688151695,
+    "n_episodes": 200
+  },
+  "stromberg": {
+    "success_rate": 1.0,
+    "mean_macro_steps": 14.685,
+    "std_macro_steps": 3.600801994000781,
+    "mean_reward": 1.05,
+    "mean_decision_ms": 0.018598733824651256,
+    "n_episodes": 200
+  }
+}

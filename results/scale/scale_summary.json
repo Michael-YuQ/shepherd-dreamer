@@ -1,0 +1,24 @@
+[
+  {
+    "method": "reactive",
+    "n_sheep": 100,
+    "success_rate": 0.58,
+    "mean_macro_steps": 1757.0,
+    "mean_macro_steps_succ": 1098.0344827586207,
+    "mean_low_level_steps": 26355.0,
+    "mean_decision_ms": 3.650487370649702,
+    "n_episodes": 100,
+    "n_success": 58
+  },
+  {
+    "method": "cem",
+    "n_sheep": 100,
+    "success_rate": 0.77,
+    "mean_macro_steps": 1329.84,
+    "mean_macro_steps_succ": 930.4285714285714,
+    "mean_low_level_steps": 19947.6,
+    "mean_decision_ms": 27.643377096933804,
+    "n_episodes": 100,
+    "n_success": 77
+  }
+]
